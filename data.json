@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T19:28:06Z",
+  "last_updated": "2026-12-25T05:13:32Z",
   "markets": {
     "US": {
       "name": "美股 S&P 500",
@@ -9,24 +9,24 @@
       "change_pct": 0.71,
       "trend": "up",
       "vix": 14.82,
-      "fear_greed_index": 13,
+      "fear_greed_index": 15,
       "fear_greed_label": "Extreme Fear"
     },
     "JP": {
       "name": "日股 日經225",
       "symbol": "%5EN225",
-      "price": 60196.63,
-      "change": -816.97,
-      "change_pct": -1.34,
+      "price": 60298.51,
+      "change": -316.88,
+      "change_pct": -0.52,
       "trend": "down"
     },
     "KR": {
       "name": "韓股 KOSPI",
       "symbol": "%5EKS11",
-      "price": 5223.44,
-      "change": 50.03,
-      "change_pct": 0.97,
-      "trend": "up"
+      "price": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "trend": "neutral"
     },
     "TW": {
       "name": "台股 加權指數",
