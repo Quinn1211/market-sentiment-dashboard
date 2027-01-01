@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-31T20:28:12Z",
+  "last_updated": "2027-01-01T05:58:10Z",
   "markets": {
     "US": {
       "name": "美股 S&P 500",
       "symbol": "%5EGSPC",
-      "price": 7263.14,
-      "change": -68.3,
-      "change_pct": -0.93,
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
       "trend": "down",
-      "vix": 18.05,
+      "vix": 17.69,
       "fear_greed_index": 19,
       "fear_greed_label": "Extreme Fear"
     },
